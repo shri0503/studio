@@ -1,3 +1,154 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "imageUrl": "https://images.unsplash.com/photo-1762441112136-4dfc6edf58e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzcGFjZSUyMGJhdHRsZXxlbnwwfHx8fDE3NjY0ODEyNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "space battle",
+      "description": "A spaceship battle in deep space."
+    },
+    {
+      "id": "hero-2",
+      "imageUrl": "https://images.unsplash.com/photo-1717564954563-e0263d335695?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmYW50YXN5JTIwbGFuZHNjYXBlfGVufDB8fHx8MTc2NjUwNjk3NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy landscape",
+      "description": "A vast fantasy landscape."
+    },
+    {
+      "id": "hero-3",
+      "imageUrl": "https://images.unsplash.com/photo-1575380591643-b2c92368dc6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjaXR5JTIwc2t5bGluZXxlbnwwfHx8fDE3NjY0ODY4ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city skyline",
+      "description": "A futuristic city skyline at night."
+    },
+    {
+      "id": "hero-4",
+      "imageUrl": "https://images.unsplash.com/photo-1610025074349-692706795cc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbmNpZW50JTIwcnVpbnN8ZW58MHx8fHwxNzY2NDUwMzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ancient ruins",
+      "description": "Exploring ancient ruins."
+    },
+    {
+      "id": "hero-5",
+      "imageUrl": "https://images.unsplash.com/photo-1707638121032-90e28ba537ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGV0ZWN0aXZlJTIwb2ZmaWNlfGVufDB8fHx8MTc2NjU0MTQ4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "detective office",
+      "description": "A noir detective office."
+    },
+    {
+      "id": "poster-1",
+      "imageUrl": "https://images.unsplash.com/photo-1712600582303-1f4aedade635?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhc3Ryb25hdXQlMjBtYW58ZW58MHx8fHwxNzY2NTU1MDA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "astronaut man",
+      "description": "Portrait of a male astronaut."
+    },
+    {
+      "id": "poster-2",
+      "imageUrl": "https://images.unsplash.com/photo-1761414140137-9d6a3c704a8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmYW50YXN5JTIwcXVlZW58ZW58MHx8fHwxNzY2NDg2OTY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy queen",
+      "description": "Portrait of a fantasy queen."
+    },
+    {
+      "id": "poster-3",
+      "imageUrl": "https://images.unsplash.com/photo-1645976531514-33221ad57007?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjeWJlcnB1bmslMjB3b21hbnxlbnwwfHx8fDE3NjY1NTUwMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk woman",
+      "description": "A woman in a cyberpunk city."
+    },
+    {
+      "id": "poster-4",
+      "imageUrl": "https://images.unsplash.com/photo-1642013352168-ccb46a0ac67f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhZHZlbnR1cmVyJTIwbWFwfGVufDB8fHx8MTc2NjU1NTAwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "adventurer map",
+      "description": "An adventurer looking at a map."
+    },
+    {
+      "id": "poster-5",
+      "imageUrl": "https://images.unsplash.com/photo-1664792557142-d38d6c851bf6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkZXRlY3RpdmUlMjBzaGFkb3d8ZW58MHx8fHwxNzY2NTU1MDA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "detective shadow",
+      "description": "A detective in the shadows."
+    },
+    {
+      "id": "poster-6",
+      "imageUrl": "https://images.unsplash.com/photo-1696272440000-0808a203c852?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyb2JvdCUyMGZhY2V8ZW58MHx8fHwxNzY2NTU1MDA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "robot face",
+      "description": "Close-up of a robot's face."
+    },
+    {
+      "id": "poster-7",
+      "imageUrl": "https://images.unsplash.com/photo-1731194916944-16ccc7ae260b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzb3JjZXJlciUyMG1hZ2ljfGVufDB8fHx8MTc2NjU1NTAwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sorcerer magic",
+      "description": "A sorcerer casting a spell."
+    },
+    {
+      "id": "poster-8",
+      "imageUrl": "https://images.unsplash.com/photo-1562813733-b31f71025d54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoYWNrZXIlMjBjb2RlfGVufDB8fHx8MTc2NjUyNDg4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hacker code",
+      "description": "A hacker surrounded by code."
+    },
+    {
+      "id": "poster-9",
+      "imageUrl": "https://images.unsplash.com/photo-1645712421655-90e54950fd78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqdW5nbGUlMjBleHBsb3JlcnxlbnwwfHx8fDE3NjY1NTUwMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jungle explorer",
+      "description": "An explorer in a dense jungle."
+    },
+    {
+      "id": "poster-10",
+      "imageUrl": "https://images.unsplash.com/photo-1746825223990-f4200e478276?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmZW1tZSUyMGZhdGFsZXxlbnwwfHx8fDE3NjY1NTUwMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "femme fatale",
+      "description": "A mysterious femme fatale."
+    },
+    {
+      "id": "poster-11",
+      "imageUrl": "https://images.unsplash.com/photo-1640386355103-83ebf7c6c83e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbGllbiUyMHBsYW5ldHxlbnwwfHx8fDE3NjY1MDcwMDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "alien planet",
+      "description": "An alien planet landscape."
+    },
+    {
+      "id": "poster-12",
+      "imageUrl": "https://images.unsplash.com/photo-1746793474015-68de17aac5ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkcmFnb24lMjBmaXJlfGVufDB8fHx8MTc2NjU1NTAwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dragon fire",
+      "description": "A dragon breathing fire."
+    },
+    {
+      "id": "poster-13",
+      "imageUrl": "https://images.unsplash.com/photo-1576633587382-13ddf37b1fc1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx2aXJ0dWFsJTIwcmVhbGl0eXxlbnwwfHx8fDE3NjY0NDM1ODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "virtual reality",
+      "description": "Someone using a VR headset."
+    },
+    {
+      "id": "poster-14",
+      "imageUrl": "https://images.unsplash.com/photo-1757668267013-bf988e1630cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsb3N0JTIwdGVtcGxlfGVufDB8fHx8MTc2NjU1NTAwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lost temple",
+      "description": "A hidden temple in the mountains."
+    },
+    {
+      "id": "poster-15",
+      "imageUrl": "https://images.unsplash.com/photo-1737638466108-71c9e2e64ec8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cmFpbnklMjBhbGxleXxlbnwwfHx8fDE3NjY1NTUwMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rainy alley",
+      "description": "A dark, rainy city alley."
+    },
+    {
+      "id": "poster-16",
+      "imageUrl": "https://images.unsplash.com/photo-1467685790346-20bfe73a81f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxnYWxheHklMjBzdGFyc3xlbnwwfHx8fDE3NjY1MTY4NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "galaxy stars",
+      "description": "A vibrant galaxy."
+    },
+    {
+      "id": "poster-17",
+      "imageUrl": "https://images.unsplash.com/photo-1711523645098-838ccc182d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtZWRpZXZhbCUyMGtuaWdodHxlbnwwfHx8fDE3NjY1MTMxODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medieval knight",
+      "description": "A knight in shining armor."
+    },
+    {
+      "id": "poster-18",
+      "imageUrl": "https://images.unsplash.com/photo-1738081614880-fe1df7a5a8b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aG9sb2dyYW0lMjBjaXR5fGVufDB8fHx8MTc2NjU1NTAwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hologram city",
+      "description": "A city with holographic ads."
+    },
+    {
+      "id": "poster-19",
+      "imageUrl": "https://images.unsplash.com/photo-1566288592443-0a0d6853dddc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkZXNlcnQlMjBydWluc3xlbnwwfHx8fDE3NjY1MTE1NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desert ruins",
+      "description": "Ruins in a vast desert."
+    },
+    {
+      "id": "poster-20",
+      "imageUrl": "https://images.unsplash.com/photo-1465929639680-64ee080eb3ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxvbGQlMjBsaWJyYXJ5fGVufDB8fHx8MTc2NjQ4MDM4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "old library",
+      "description": "An old, mysterious library."
+    }
+  ]
 }
